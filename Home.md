@@ -1,0 +1,54 @@
+# Welcome to MediaDC Wiki
+
+Nextcloud Media Duplicate Collector application
+
+**📸📹 Collect photo and video duplicates to save your cloud storage**
+
+## Why is this so awesome?
+
+* **:recycle: Delete a huge amount of duplicate photos/videos with different resolutions, sizes and formats**
+* **:watch: Schedule duplicates collection**
+* **:bulb: Easily save your cloud storage space and time for sorting**
+
+_HERE INSERT 2-4 PICS WITH RELEASE GUI that show that WE ARE AWESOME!_
+
+## [Install Requirements](#installation)
+
+To install MediaDC application just download and enable it from Nextcloud Apps store. After that you need to press **install** button for auto install python module dependencies on _Configuration_ page, that appears on first installation (only for administrator). On some systems, additional steps are needed. Look at [**Auto Install FAQ**](/Auto-Install-FAQ).
+| Name | Version |
+|------|---------|
+| PHP | ^7.4 |
+| Python | ^3.6.8 |
+| Nextcloud | ^21 |
+
+_HERE PICTURES WITH AUTO INSTALL FOR PEOPLE!_
+
+---
+
+## [Usage](#usage)
+
+HERE PICTURES WITH DESCRIPTION ABOUT BASIC USAGE
+
+---
+
+
+## [Links](#links)
+
+**Frequently asked questions:** [**FAQ**](https://gitlab.com/andrey18106x/mediadc-dev/-/wikis/FAQ)
+
+**For install python dependencies with hands visit:** [**Manual Install**](/Manual-install)
+
+**To read more about python requirements part and understand what happens install process:** [**Install Overview**](https://gitlab.com/andrey18106x/mediadc-dev/-/wikis/Install-Overview)
+
+**If your problem is not listed in any previous links, please report it:** [**Report Issue**](https://github.com/andrey18106/mediadc/issues/new)
+
+**To read about how project works inside, visit:** [**Development Documentation**](/Development-Documentation)
+
+_We always happy to hear about new ideas, proposals and pull requests._
+
+---
+
+
+## [Changelog](#changelog)
+
+__To be filled__
