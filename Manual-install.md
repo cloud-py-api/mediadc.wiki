@@ -13,7 +13,7 @@ Here we install all needed packages globally, remember that you can install only
 3. Update pip:
 
    `sudo -H python3 -m pip install --upgrade pip`
-4. Install dev packages for python. It need for compiling python modules that have no binary wheel distro's. We are working on this, so in future this step will be not needed. Execute:
+4. (Optional) Install dev packages for python. It need for compiling python modules that have no binary wheel distro's. We are working on this, so in future this step will be not needed. If this step is needed for you for x86/arm8(aarch64) CPU - please report it for us. Execute:
 
    `sudo apt install build-essential python3-dev -y`
 5. Install required modules:
@@ -30,9 +30,9 @@ Here we install all needed packages globally, remember that you can install only
    If you use mysql/mariadb, then execute:
 
    `sudo -H python3 -m pip install pynacl cryptography`
-7. Install optional module pyheif:
+7. Install optional module pillow_heif:
 
-   `sudo -H python3 -m pip install pyheif`
+   `sudo -H python3 -m pip install pillow_heif `
 
    If this step throws an error, try update pip(step2).
 8. Install boost modules:
@@ -54,17 +54,3 @@ Here we install all needed packages globally, remember that you can install only
 4. Perform steps from Debian/Ubuntu from step 5 to end. That's all!
 
 #### 
-
----
-
-#### Additional useful info for compilation from sources(if needed):
-
-#### Fedora34, PyHeif:
-
-If on Fedora you want to compile PyHeif From sources
-
-`sudo dnf install -y https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`
-
-`sudo dnf install -y libheif`
-
-After that pip will successfully install PyHeif from sources.
