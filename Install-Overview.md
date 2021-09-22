@@ -23,7 +23,7 @@ For processing HEIC(HIF) images (Apple format) need module `pillow_heif`.
 
 ## Auto Install algorithm
 
-1. Check if PIP module with version >= 19.0 is present.(Centos/Fedora by default has very old PIP, so to use global PIP during auto install upgrade it)
+1. Check if PIP module with version >= 19.0 is present.(Centos by default has very old PIP, so to use global PIP during auto install upgrade it)
 
    If PIP is ok, then step 3 will next.
 2. Download `https://bootstrap.pypa.io/get-pip.py` and executes it with next arguments:
