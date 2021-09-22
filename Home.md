@@ -53,4 +53,6 @@ _We always happy to hear about new ideas, proposals and pull requests._
 
 ## [Changelog](#changelog)
 
-__To be filled__
+> Version 0.1.0 (24 September 2021)
+
+First release.
