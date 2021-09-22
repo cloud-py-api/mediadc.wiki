@@ -30,7 +30,7 @@
    `sudo dnf install gcc-c++ python3-devel -y`
 3. **Install of optional packets fails**
 
-   If package [pillow_heif](https://github.com/bigcat88/pillow_heif) is not installed after auto install, please create issue there, and I will try to fix it.
+   If package [pillow_heif](https://github.com/bigcat88/pillow_heif) is not installed after auto install, please create issue [here](https://github.com/bigcat88/pillow_heif/issues/new), and I will try to fix it.
    For all other optional packages - come [here](https://github.com/andrey18106/mediadc/issues/new)
 
 4. **My problem with auto install is not listed here.**
