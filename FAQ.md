@@ -1,6 +1,6 @@
 - Do I need manual install? What way to go is the optimal?
 
-  Recommended method of installation is auto install. If you wish you can install global **pip**(version 19+ required).
+  Recommended method of installation is _**auto install**_. If you wish you can install global **pip**(version 19+ required).
 
 - Does it support **encrypted** files?
 
