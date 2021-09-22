@@ -30,12 +30,12 @@ Here we install all needed packages globally, remember that you can install only
    If you use mysql/mariadb, then execute:
 
    `sudo -H python3 -m pip install pynacl cryptography`
-7. Install optional module pillow_heif:
+7. (Optional) Install optional module pillow_heif:
 
    `sudo -H python3 -m pip install pillow_heif `
 
    If this step throws an error, try update pip(step2).
-8. Install boost modules:
+8. (Optional) Install boost modules:
 
    `sudo -H python3 -m pip install hexhamming`
 9. Go to MediaDC install page, and press "Check" button, and start to use it!
