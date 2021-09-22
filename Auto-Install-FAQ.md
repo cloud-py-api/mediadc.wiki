@@ -9,7 +9,7 @@
   No, it cant break anything in system. All you need to do is to remove `local` folder inside MediaDC app or app completely.
 * **Can I perform partial manual install and end it with auto install?**
 
-  Yes, those python packages that are already present will be not installed second time. [More info.](https://github.com/andrey18106/mediadc/wiki/Install-Overview)
+  Yes, those python packages that are already present will be not installed second time. [More info.](https://github.com/andrey18106/mediadc/wiki/Install-Overview#auto-install-algorithm)
 
 ## Known Problems
 
