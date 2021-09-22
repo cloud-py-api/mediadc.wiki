@@ -1,6 +1,6 @@
 - Does it support **encrypted** files?
 
-  Yes, but not all video formats are supported. Some `MOV` files that has headers in the end of file will be skipped. You can read more here\[insert link\].
+  Yes, but not all video formats currently are supported. Some `MOV`, `mp4` and other files that has headers in the end of file will be skipped. We working on full support for all video formats to work when they are encrypted, so stay with us. 👍 
 - Does it support shared files from **other NC instances** or **external storages**?
 
   Yes, the same thing as for **encrypted** files.
