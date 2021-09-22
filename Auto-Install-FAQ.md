@@ -6,7 +6,7 @@
   Partial. Required packages seems to work. Optional/Boost - not all. You can look at  [manual install](https://github.com/andrey18106/mediadc/wiki/Manual-install) and try to install them yourself. We work to fully support ARM with auto install.
 * **Can auto install break my system? How return system to previous state?**
 
-  No, it cant break anything in system. All you need to do is to remove `local` folder inside MediaDC app or app completely.
+  No, it cant break anything in system. All you need to do is to remove `local` folder inside MediaDC app or the app itself.
 * **Can I perform partial manual install and end it with auto install?**
 
   Yes, those python packages that are already present will be not installed second time. [More info.](https://github.com/andrey18106/mediadc/wiki/Install-Overview#auto-install-algorithm)
