@@ -1,6 +1,9 @@
+- Do I need manual install? What way to go is the optimal?
+  Recommended method of installation is auto install. If you wish you can install global **pip**(version 19+ required).
+
 - Does it support **encrypted** files?
 
-  Yes, but not all video formats currently are supported. Some `MOV`, `mp4` and other files that has headers in the end of file will be skipped. We working on full support for all video formats to work when they are encrypted, so stay with us. 👍 
+  Yes, but not all video formats currently are supported. Some `MOV`, `mp4` and other files that has headers in the end of file will be skipped. We working on full support for all video formats to work when they are encrypted, so stay with us.
 - Does it support shared files from **other NC instances** or **external storages**?
 
   Yes, the same thing as for **encrypted** files.
