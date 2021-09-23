@@ -2,13 +2,13 @@
 
 Nextcloud Media Duplicate Collector application
 
-**📸📹 Collect photo and video duplicates to save your cloud storage**
+**📸📹 Collect photo and video duplicates to save your cloud storage space**
 
 ## Why is this so awesome?
 
-* **:recycle: Delete a huge amount of duplicate photos/videos with different resolutions, sizes and formats**
+* **:recycle: Detects a huge amount of duplicate photos/videos with different resolutions, sizes and formats**
 * **:watch: Schedule duplicates collection**
-* **:bulb: Easily save your cloud storage space and time for sorting**
+* **:bulb: Easily saves your cloud storage space and time for sorting**
 
 ![mediadc](https://github.com/andrey18106/mediadc/blob/main/screenshots/screenshot.png)
 
