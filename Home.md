@@ -44,7 +44,7 @@ HERE PICTURES WITH DESCRIPTION ABOUT BASIC USAGE
 
 **If your problem is not listed in any previous links, please report it:** [**Report Issue**](https://github.com/andrey18106/mediadc/issues/new)
 
-**To read more about what to expect next and future ideas for project, visit:** [**Development Documentation**](Development-Documentation)
+**To read more about what to expect next and future ideas for project, visit:** [**Whats next**](https://github.com/andrey18106/mediadc/wiki/Whats-next)
 
 _We always happy to hear about new ideas, proposals and pull requests._
 
