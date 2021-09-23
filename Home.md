@@ -6,7 +6,7 @@ Nextcloud Media Duplicate Collector application
 
 ## Why is this so awesome?
 
-* **:recycle: Detects a huge amount of duplicate photos/videos with different resolutions, sizes and formats**
+* **:recycle: Detects similar and duplicate photos/videos with different resolutions, sizes and formats**
 * **:watch: Schedule duplicates collection**
 * **:bulb: Easily saves your cloud storage space and time for sorting**
 
