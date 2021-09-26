@@ -55,9 +55,12 @@ _We always happy to hear about new ideas, proposals and pull requests._
 
 > Version 0.1.1 (26 September 2021)
 
-Fixed description, changelog, screenshots.
-Fixed not working preview of image/video on Nextcloud 22 version.
+* Fixed description, changelog, screenshots.
+
+* Fixed not working preview of image/video on Nextcloud 22 version.
+
+
 
 > Version 0.1.0 (24 September 2021)
 
-First release.
+* First release.
