@@ -10,9 +10,8 @@ Nextcloud Media Duplicate Collector application
 * **:watch: Schedule duplicates collection**
 * **:bulb: Easily saves your cloud storage space and time for sorting**
 
-![mediadc](https://github.com/andrey18106/mediadc/blob/main/screenshots/screenshot.png)
-
-_HERE INSERT 2-4 PICS WITH RELEASE GUI that show that WE ARE AWESOME!_
+<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/task-managment.png" alt="mediadc-task" width="1024"/>
+<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/admin-config.png" alt="mediadc-config" width="1024"/>
 
 ## [Install Requirements](#installation)
 
@@ -23,7 +22,7 @@ To install MediaDC application just download and enable it from Nextcloud Apps s
 | Python    | ^3.6.8   |
 | Nextcloud | ^21      |
 
-_HERE PICTURES WITH AUTO INSTALL FOR PEOPLE!_
+<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/install-view.png" alt="mediadc-installed" width="1024"/>
 
 ---
 
