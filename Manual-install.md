@@ -48,7 +48,8 @@ Here we install all needed packages globally, remember that you can install only
 2. Update pip tol latest:
 
    `sudo python3 -m pip install --upgrade pip setuptools`
-3. (Optional) Install dev packages for python. It need for compiling python modules that have no binary wheel distro's. We are working on this, so in future this step will be not needed. If this step is needed for you for x86/arm8(aarch64) CPU - please report it for us.:
+3. (Optional) Install dev packages for python. It need for compiling python modules that have no binary wheel distro's. We are working on this, so in future this step will be not needed. If this step is needed for you for x86/arm8(aarch64) CPU - please report it for us.
+Execute:
 
    `sudo dnf install gcc-c++ python3-devel -y`
 4. Perform steps from Debian/Ubuntu from step 5 to end. That's all!
