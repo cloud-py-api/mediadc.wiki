@@ -56,7 +56,7 @@ _We always happy to hear about new ideas, proposals and pull requests._
 
 * Fixed description, changelog, screenshots.
 
-* Fixed not working preview of image/video on Nextcloud 22 version.
+* Fixed not working Viewer of image/video on Nextcloud 22 version.
 
 
 
