@@ -39,6 +39,8 @@ If task successfully created you will see an appropriate notification and a new 
 | 4 | optional   | Choose target mime type (photo [default], video, or photo and video)                        |
 | 5 | optional   | Choose similarity threshold (if default doesn't fit your requirements)                      |
 
+After task finished (appropriate status will indicate it) you can see the results of scanning, delete found duplicates, remove group without deleting their files (if the result not satisfies you), restart task with previous settings, edit task and restart, and finally delete the task if it not needed any more.
+
 ---
 
 
