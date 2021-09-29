@@ -19,3 +19,16 @@ On results page you can:
 * change view settings(left bottom corner)
 
 # Admin options
+
+Available in Nextcloud->Settings->**Groupware** page.
+
+Admin can change:
+* **Hashing algorithm** (\*)
+* **Default similarity threshold**
+* **Hash size** (\*)
+* **Global Exclude list** (only patterns)
+* **Running tasks limit** (how many task can run simultaneously)
+* **Remote/Encrypted file size limit to process** (for files that are shared from external storages or other NC instances)
+
+\* - will erase all generated media hashes in application's database, results from previous finished tasks will stay.
+
