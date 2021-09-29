@@ -35,3 +35,9 @@ Nextcloud Media Duplicate Collector application
 _We always happy to hear about new ideas, proposals and pull requests._
 
 ---
+
+*Based on [ImageHash](https://github.com/JohannesBuchner/imagehash/) code with modifications.
+
+*Tech details about how media hashes works can be found [here](https://content-blockchain.org/research/testing-different-image-hash-functions/) and [here](https://tech.okcupid.com/evaluating-perceptual-image-hashes-at-okcupid-e98a3e74aa3a)
+
+---
