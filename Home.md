@@ -18,9 +18,9 @@ Nextcloud Media Duplicate Collector application
 
 ## [Links](#links)
 
-**Installation:** [** Installation**](https://github.com/andrey18106/mediadc/wiki/Installation)
+**How to install:** [**Installation**](https://github.com/andrey18106/mediadc/wiki/Installation)
 
-**How to:** [**Usage**](https://github.com/andrey18106/mediadc/wiki/Usage)
+**How to use:** [**Usage**](https://github.com/andrey18106/mediadc/wiki/Usage)
 
 **Frequently asked questions:** [**FAQ**](FAQ)
 
