@@ -55,7 +55,7 @@ Execute:
 4. Perform steps from Debian/Ubuntu from step 5 to end. That's all!
 
 
-#### Install all python requirements globally with one command(available from MediaDC version 0.1.2):
+#### ~~Install all python requirements globally with one command~~(available from MediaDC version 0.1.2):
 
 1. Be sure to have pip version 19+ and python 3.6+(do steps 1-4 for Debian/Ubuntu from this page, or steps 1-3 for Centos/Fedora for this).
 
