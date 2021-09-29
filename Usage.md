@@ -1,5 +1,3 @@
-## Usage
-
 On the Tasks page you can see the form for creating a new Collector Task.
 If task successfully created you will see an appropriate notification and a new task in the list next to the form.
 
