@@ -59,18 +59,3 @@ After task finished (appropriate status will indicate it) you can see the result
 _We always happy to hear about new ideas, proposals and pull requests._
 
 ---
-
-
-## [Changelog](#changelog)
-
-> Version 0.1.1 (26 September 2021)
-
-* Fixed description, changelog, screenshots.
-
-* Fixed not working Viewer of image/video on Nextcloud 22 version.
-
-
-
-> Version 0.1.0 (24 September 2021)
-
-* First release.
