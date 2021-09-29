@@ -10,7 +10,7 @@ Here we install all needed packages globally, remember that you can install only
 2. Install pip:
 
    `sudo apt install python3-pip -y`
-3. Update pip:
+3. Upgrade pip:
 
    `sudo -H python3 -m pip install --upgrade pip`
 4. (Optional) Install dev packages for python. It need for compiling python modules that have no binary wheel distro's. We are working on this, so in future this step will be not needed. If this step is needed for you for x86/arm8(aarch64) CPU - please report it for us. Execute:
@@ -45,7 +45,7 @@ Here we install all needed packages globally, remember that you can install only
 1. Install Python:
 
    `sudo dnf install python3 -y`
-2. Update pip tol latest:
+2. Upgrade pip to latest:
 
    `sudo python3 -m pip install --upgrade pip setuptools`
 3. (Optional) Install dev packages for python. It need for compiling python modules that have no binary wheel distro's. We are working on this, so in future this step will be not needed. If this step is needed for you for x86/arm8(aarch64) CPU - please report it for us.
@@ -53,5 +53,18 @@ Execute:
 
    `sudo dnf install gcc-c++ python3-devel -y`
 4. Perform steps from Debian/Ubuntu from step 5 to end. That's all!
+
+
+#### Install all python requirements globally with one command(available from MediaDC version 0.1.2):
+
+1. Be sure to have pip version 19+ and python 3.6+(do steps 1-4 for Debian/Ubuntu from this page, or steps 1-3 for Centos/Fedora for this).
+
+2. Run: 
+
+   `sudo -H python3 -m pip install -r "%path_to_mediadc%/lib/Service/python/requirements.txt"`
+
+   or
+
+   `sudo -H python3 -m pip install -r https://raw.githubusercontent.com/andrey18106/mediadc/main/lib/Service/python/requirements.txt`
 
 #### 
