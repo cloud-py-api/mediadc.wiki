@@ -3,7 +3,7 @@
 - [Installation](home#installation)
 - [Usage](home#usage)
 - [Links](home#links)
-- [Changelog](home#changelog)
+- [Changelog](https://github.com/andrey18106/mediadc/blob/main/CHANGELOG.md)
 
 ### [FAQ](FAQ)
 ### [Report Issue](https://github.com/andrey18106/mediadc/issues/new)
