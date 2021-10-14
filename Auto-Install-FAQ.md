@@ -10,6 +10,9 @@
 * **Can I perform partial manual install and end it with auto install?**
 
   Yes, those python packages that are already present will be not installed second time. [More info.](https://github.com/andrey18106/mediadc/wiki/Install-Overview#auto-install-algorithm)
+* **For Proxmox(and other QEMU/KVM) users**
+
+  If your CPU inside VM does not support SSE4 instructions(`cat /proc/cpuinfo | grep sse4`), do not install module `hexhamming`. By default it is not installed with auto install. 
 
 ## Known Problems
 
