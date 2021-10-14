@@ -35,7 +35,9 @@ Here we install all needed packages globally, remember that you can install only
    `sudo -H python3 -m pip install pillow_heif `
 
    If this step throws an error, try update pip(step2).
-8. (Optional) Install boost modules(be sure that your CPU supports SSE4 instructions, output of `cat /proc/cpuinfo | grep sse4` must not be empty):
+8. (Optional) Install boost modules:
+   
+   _Be sure that your CPU supports SSE4 instructions, output of `cat /proc/cpuinfo | grep sse4` must not be empty._
 
    `sudo -H python3 -m pip install hexhamming`
 9. Go to MediaDC install page, and press "Check" button, and start to use it!
