@@ -5,7 +5,7 @@ On some systems, additional steps are needed, they are described here: [Auto Ins
 ## Requirements:
 | Name      | Version  |
 |-----------|----------|
-| PHP       | ^7.4     |
+| PHP       | ^7.3     |
 | Python    | ^3.6.8   |
 | Nextcloud | ^21      |
 | Database  | MySQL, MariaDB, PostgreSQL |
