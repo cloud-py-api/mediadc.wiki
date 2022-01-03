@@ -4,6 +4,8 @@ Nextcloud Media Duplicate Collector application
 
 **📸📹 Collect photo and video duplicates to save your cloud storage space**
 
+| **Not working on FreeBSD systems for now**
+
 ## Why is this so awesome?
 
 * **:recycle: Detects similar and duplicate photos/videos with different resolutions, sizes and formats**
