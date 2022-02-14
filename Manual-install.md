@@ -37,8 +37,6 @@ Here we install all needed packages globally, remember that you can install only
    If this step throws an error, try update pip(step2).
 8. (Optional) Install boost modules:
    
-   _Be sure that your CPU supports SSE4 instructions, output of `cat /proc/cpuinfo | grep sse4` must not be empty._
-
    `sudo -H python3 -m pip install hexhamming`
 9. Go to MediaDC install page, and press "Check" button, and start to use it!
 
@@ -59,7 +57,7 @@ Execute:
 
 #### Install all python requirements globally with one command:
 
-1. Be sure to have pip version 19+ and python 3.6+(do steps 1-4 for Debian/Ubuntu from this page, or steps 1-3 for Centos/Fedora for this).
+1. Be sure to have pip version 20+ and python 3.6+(do steps 1-4 for Debian/Ubuntu from this page, or steps 1-3 for Centos/Fedora for this).
 
 2. Run: 
 
