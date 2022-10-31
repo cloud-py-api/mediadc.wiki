@@ -15,4 +15,4 @@ It can be used simply by adding the following environment variable to the docker
 | Database  | MySQL, MariaDB, PostgreSQL |
 
 
-<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/install-view.png" alt="mediadc-installed" width="1024"/>
+<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/mediadc_configuration.png" alt="mediadc-installed" width="1024"/>
