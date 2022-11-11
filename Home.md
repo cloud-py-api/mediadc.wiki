@@ -12,8 +12,8 @@ Nextcloud Media Duplicate Collector application
 * **:watch: Schedule duplicates collection**
 * **:bulb: Easily saves your cloud storage space and time for sorting**
 
-<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/task-managment.png" alt="mediadc-task" width="1024"/>
-<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/admin-config.png" alt="mediadc-config" width="1024"/>
+<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/mediadc_home.png" alt="mediadc_home" width="1024"/>
+<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/mediadc_configuration.png" alt="mediadc_configuration" width="1024"/>
 
 ---
 
