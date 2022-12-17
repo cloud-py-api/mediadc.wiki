@@ -13,7 +13,7 @@ Nextcloud Media Duplicate Collector application
 * **:bulb: Easily saves your cloud storage space and time for sorting**
 
 <img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/mediadc_home.png" alt="mediadc_home" width="1024"/>
-<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/mediadc_configuration.png" alt="mediadc_configuration" width="1024"/>
+<img src="https://github.com/andrey18106/mediadc/blob/v0.2.0/screenshots/mediadc_configuration.png" alt="mediadc_configuration" width="1024"/>
 
 ---
 
