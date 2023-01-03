@@ -4,6 +4,16 @@ Nextcloud Media Duplicate Collector application
 
 **📸📹 Collect photo and video duplicates to save your cloud storage space**
 
+### MediaDC 0.3.0+ important notice
+
+Since MediaDC 0.3.0 version **[cloud_py_api](https://apps.nextcloud.com/apps/cloud_py_api)** required to be installed and enabled first.
+The same way for updates `cloud_py_api` should be updated first, then update MediaDC.
+With MediaDC 0.3.0 version Configaration page removed and added pre-compiled Python binaries (with no need of python installations), which being downloaded on app enable/update.
+But manual Python packages installation and usage of sources is kept, to use it follow next steps:
+1. Change to `nextcloud/apps/mediadc` directory
+2. Install required python packages from `requirements.txt` file: `python3 -m pip install -r requirements.txt`
+3. In MediaDC Admin settings uncheck option `Use pre-compilbed Python binaries`
+
 | **Not working on FreeBSD systems for now**
 
 ## Why is this so awesome?
