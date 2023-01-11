@@ -12,7 +12,7 @@ With MediaDC 0.3.0 version Configaration page removed and added pre-compiled Pyt
 But manual Python packages installation and usage of sources is kept, to use it follow next steps:
 1. Change to `nextcloud/apps/mediadc` directory
 2. Install required python packages from `requirements.txt` file: `python3 -m pip install -r requirements.txt`
-3. In MediaDC Admin settings uncheck option `Use pre-compilbed Python binaries`
+3. In MediaDC Admin settings uncheck (disable) option `Use pre-compilbed Python binaries`
 
 | **Not working on FreeBSD systems for now**
 
