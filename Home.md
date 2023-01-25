@@ -14,6 +14,8 @@ But manual Python packages installation and usage of sources is kept, to use it 
 2. Install required python packages from `requirements.txt` file: `python3 -m pip install -r requirements.txt`
 3. In MediaDC Admin settings uncheck (disable) option `Use pre-compilbed Python binaries`
 
+Tasks run logs located in mediadc appdata folder (`/path/to/nextcloud/data/appdata_ncinstanceid/mediadc/logs`).
+
 | **Not working on FreeBSD systems for now**
 
 ## Why is this so awesome?
