@@ -4,6 +4,8 @@ Nextcloud Media Duplicate Collector application
 
 **📸📹 Collect photo and video duplicates to save your cloud storage space**
 
+| Requires **[cloud_py_api](https://apps.nextcloud.com/apps/cloud_py_api)** and **[viewer](https://github.com/nextcloud/viewer)** apps
+
 ### MediaDC 0.3.0+ important notice
 
 Since MediaDC 0.3.0 version **[cloud_py_api](https://apps.nextcloud.com/apps/cloud_py_api)** required to be installed and enabled first.
