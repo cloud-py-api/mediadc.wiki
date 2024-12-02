@@ -14,5 +14,18 @@ It can be used simply by adding the following environment variable to the docker
 | Nextcloud | ^21      |
 | Database  | MySQL, MariaDB, PostgreSQL |
 
+### Configuring PHP on Plesk
+If you are using Nextcloud installed via **Plesk**, you must configure the correct PHP interpreter path in the MediaDC settings. Follow these steps:
 
-<img src="https://raw.githubusercontent.com/andrey18106/mediadc/main/screenshots/mediadc_configuration.png" alt="mediadc-installed" width="1024"/>
+1. After enabling MediaDC, navigate to the **Admin Settings** in Nextcloud.
+2. In the MediaDC configuration section:
+   - Enable the **"Use path to PHP interpreter for Python"** option.
+   - Set the **Full path to PHP interpreter for Python** to:
+     ```
+     /opt/plesk/php/8.x/bin/php
+     ```
+     Replace `8.x` with your specific PHP version (e.g., `8.2`).
+3. Save your settings and verify that MediaDC functions as expected.
+
+This will ensure that MediaDC can correctly execute PHP-related tasks on a Plesk-managed system.
+
